@@ -1,5 +1,3 @@
-# Portafolio
-
 # Monitoreo Biomédico con IA e IoT
 
 Proyecto de Sistemas Embebidos – Raspberry Pi, ECG, PPG, IMU y Machine Learning.
